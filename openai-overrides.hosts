@@ -1,0 +1,6 @@
+# Pinned reachable GeoHide gateway for OpenAI services
+# Used before the public hosts lists so daily refresh keeps these overrides.
+45.131.64.204 chatgpt.com
+45.131.64.204 openai.com
+45.131.64.204 oaistatic.com
+45.131.64.204 oaiusercontent.com
