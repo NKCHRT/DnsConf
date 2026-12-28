@@ -1,6 +1,7 @@
-# Pinned reachable WLRUS gateway for OpenAI services (updated 2026-12-26).
-# Used before the public hosts lists so daily refresh keeps these overrides.
-191.217.212.117 chatgpt.com
-191.217.212.117 openai.com
-191.217.212.117 oaistatic.com
-191.217.212.117 oaiusercontent.com
+# OpenAI traffic is routed to the native Windows port proxy on 127.0.0.2:443.
+# It forwards TLS unchanged to the working gateway port 45.131.64.204:8443.
+# 127.0.0.2 is used instead of 127.0.0.1 because DnsConf filters 127.0.0.1 as a block address.
+127.0.0.2 chatgpt.com
+127.0.0.2 openai.com
+127.0.0.2 oaistatic.com
+127.0.0.2 oaiusercontent.com
